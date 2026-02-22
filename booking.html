@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Sesi - SOKUL</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Simple Header -->
+    <header class="simple-header">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SOKUL</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-wrapper">
+                <!-- Form -->
+                <div class="booking-form">
+                    <div class="form-header">
+                        <h1>Booking Sesi Mentoring</h1>
+                        <p>Isi data berikut untuk memesan sesi dengan mentor</p>
+                    </div>
+                    
+                    <!-- Mentor Info Summary -->
+                    <div class="mentor-summary">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Mentor">
+                        <div>
+                            <h3>Rizky Aditya</h3>
+                            <p>Teknik Informatika • UI</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (128 ulasan)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form id="bookingForm" onsubmit="handleBooking(event)">
+                        <!-- Package Selection -->
+                        <div class="form-group">
+                            <label>Pilih Paket</label>
+                            <div class="package-select">
+                                <label class="pkg-option">
+                                    <input type="radio" name="package" value="1" checked onchange="updateTotal(75000)">
+                                    <div class="pkg-content">
+                                        <div class="pkg-name">1 Sesi</div>
+                                        <div class="pkg-price">Rp75.000</div>
+                                    </div>
+                                </label>
+                                
+                                <label class="pkg-option">
+                                    <input type="radio" name="package" value="4" onchange="updateTotal(280000)">
+                                    <div class="pkg-content">
+                                        <div class="pkg-name">4 Sesi <span class="badge-save">Hemat Rp20rb</span></div>
+                                        <div class="pkg-price">Rp280.000</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Date Selection -->
+                        <div class="form-group">
+                            <label for="date">Pilih Tanggal</label>
+                            <input type="date" id="date" name="date" required min="2026-02-23">
+                        </div>
+                        
+                        <!-- Time Selection -->
+                        <div class="form-group">
+                            <label>Pilih Waktu</label>
+                            <div class="time-slots">
+                                <label class="time-slot">
+                                    <input type="radio" name="time" value="09:00" required>
+                                    <span>09:00</span>
+                                </label>
+                                <label class="time-slot">
+                                    <input type="radio" name="time" value="14:00">
+                                    <span>14:00</span>
+                                </label>
+                                <label class="time-slot">
+                                    <input type="radio" name="time" value="16:00">
+                                    <span>16:00</span>
+                                </label>
+                                <label class="time-slot">
+                                    <input type="radio" name="time" value="19:00">
+                                    <span>19:00</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Personal Info -->
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="whatsapp">Nomor WhatsApp</label>
+                            <div class="input-with-icon">
+                                <span class="country-code">+62</span>
+                                <input type="tel" id="whatsapp" name="whatsapp" placeholder="81234567890" required>
+                            </div>
+                            <small class="form-hint">Contoh: 81234567890 (tanpa 0 di depan)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="topic">Topik yang Ingin Dibahas</label>
+                            <textarea id="topic" name="topic" rows="3" placeholder="Contoh: Saya ingin belajar dasar Python untuk tugas kampus..." required></textarea>
+                        </div>
+                        
+                        <!-- Total -->
+                        <div class="booking-total">
+                            <div class="total-row">
+                                <span>Total Pembayaran</span>
+                                <span class="total-amount" id="totalAmount">Rp75.000</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large btn-block">
+                            <i class="fab fa-whatsapp"></i> Booking via WhatsApp
+                        </button>
+                        
+                        <p class="form-note">
+                            <i class="fas fa-info-circle"></i>
+                            Anda akan diarahkan ke WhatsApp untuk konfirmasi pembayaran
+                        </p>
+                    </form>
+                </div>
+                
+                <!-- Sidebar Info -->
+                <div class="booking-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-shield-alt"></i> Jaminan Keamanan</h3>
+                        <ul>
+                            <li>Mentor terverifikasi</li>
+                            <li>Uang kembali jika mentor tidak hadir</li>
+                            <li>Privasi data terjaga</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-question-circle"></i> Butuh Bantuan?</h3>
+                        <p>Hubungi kami di:</p>
+                        <p><strong>WhatsApp:</strong> 0812-3456-7890</p>
+                        <p><strong>Email:</strong> hello@sokul.id</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Set minimum date to today
+        document.getElementById('date').min = new Date().toISOString().split('T')[0];
+        
+        // Update total price
+        function updateTotal(amount) {
+            document.getElementById('totalAmount').textContent = 'Rp' + amount.toLocaleString('id-ID');
+        }
+        
+        // Handle form submission
+        function handleBooking(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(e.target);
+            const data = Object.fromEntries(formData);
+            
+            // Format WhatsApp message
+            const message = `*Booking Baru SOKUL*%0A%0A` +
+                          `*Mentor:* Rizky Aditya%0A` +
+                          `*Paket:* ${data.package} Sesi%0A` +
+                          `*Tanggal:* ${data.date}%0A` +
+                          `*Waktu:* ${data.time}%0A%0A` +
+                          `*Data Pemesan:*%0A` +
+                          `Nama: ${data.name}%0A` +
+                          `WhatsApp: ${data.whatsapp}%0A` +
+                          `Topik: ${data.topic}%0A%0A` +
+                          `Mohon konfirmasi ketersediaan. Terima kasih!`;
+            
+            // Open WhatsApp (ganti nomor dengan nomor admin SOKUL)
+            const whatsappURL = `https://wa.me/6281234567890?text=${message}`;
+            window.open(whatsappURL, '_blank');
+        }
+        
+        // Time slot selection
+        document.querySelectorAll('.time-slot input').forEach(input => {
+            input.addEventListener('change', function() {
+                document.querySelectorAll('.time-slot').forEach(slot => {
+                    slot.classList.remove('selected');
+                });
+                if(this.checked) {
+                    this.parentElement.classList.add('selected');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

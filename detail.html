@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Mentor - SOKUL</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SOKUL</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="mentor.html" class="active">Mentor</a></li>
+                <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            </ul>
+            
+            <div class="nav-auth">
+                <a href="#" class="btn btn-outline">Daftar</a>
+                <a href="#" class="btn btn-primary">Login</a>
+            </div>
+            
+            <button class="mobile-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Detail Mentor -->
+    <section class="mentor-detail">
+        <div class="container">
+            <div class="detail-grid">
+                <!-- Left Column -->
+                <div class="detail-left">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="https://i.pravatar.cc/300?img=11" alt="Rizky Aditya">
+                            <span class="online-status">Online</span>
+                        </div>
+                        
+                        <div class="profile-main">
+                            <h1>Rizky Aditya</h1>
+                            <p class="subtitle">Teknik Informatika • Universitas Indonesia</p>
+                            
+                            <div class="rating-large">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-number">4.9</span>
+                                <span class="rating-count">(128 ulasan)</span>
+                            </div>
+                            
+                            <div class="quick-stats">
+                                <div class="q-stat">
+                                    <span class="q-number">156</span>
+                                    <span class="q-label">Sesi Selesai</span>
+                                </div>
+                                <div class="q-stat">
+                                    <span class="q-number">89</span>
+                                    <span class="q-label">Siswa Aktif</span>
+                                </div>
+                                <div class="q-stat">
+                                    <span class="q-number">3</span>
+                                    <span class="q-label">Tahun Mengajar</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- About -->
+                    <div class="detail-section">
+                        <h2><i class="fas fa-user"></i> Tentang Saya</h2>
+                        <p>
+                            Halo! Saya Rizky, mahasiswa semester 7 Teknik Informatika UI. Saya memiliki passion di bidang programming dan sudah membantu lebih dari 100 mahasiswa dalam memahami dasar-dasar coding, algoritma, dan persiapan project.
+                        </p>
+                        <p>
+                            Metode mengajar saya santai dan sesuai dengan kebutuhan mahasiswa. Saya percaya setiap orang bisa coding asalkan ada pendampingan yang tepat. Yuk belajar bareng!
+                        </p>
+                    </div>
+                    
+                    <!-- Skills -->
+                    <div class="detail-section">
+                        <h2><i class="fas fa-tools"></i> Keahlian</h2>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+                            <span class="skill-tag"><i class="fas fa-database"></i> Database</span>
+                            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Mobile Dev</span>
+                            <span class="skill-tag"><i class="fas fa-robot"></i> Machine Learning</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Reviews -->
+                    <div class="detail-section">
+                        <h2><i class="fas fa-comments"></i> Ulasan Siswa</h2>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <img src="https://i.pravatar.cc/150?img=12" alt="User">
+                                <div>
+                                    <h4>Andi Pratama</h4>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">2 minggu lalu</span>
+                            </div>
+                            <p class="review-text">
+                                Kak Rizky sangat sabar dalam menjelaskan konsep yang sulit. Dari yang awalnya bingung sama OOP, sekarang sudah bisa bikin project sendiri. Recommended banget!
+                            </p>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <img src="https://i.pravatar.cc/150?img=8" alt="User">
+                                <div>
+                                    <h4>Lisa Maulida</h4>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">1 bulan lalu</span>
+                            </div>
+                            <p class="review-text">
+                                Mentor yang asik dan tidak kaku. Bisa ngajarin dengan bahasa yang mudah dimengerti. Harganya juga terjangkau untuk mahasiswa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Booking Card -->
+                <div class="detail-right">
+                    <div class="booking-card sticky">
+                        <div class="price-header">
+                            <div class="price-tag">
+                                <span class="currency">Rp</span>
+                                <span class="amount">75.000</span>
+                                <span class="per">/sesi</span>
+                            </div>
+                            <p class="price-note">Paket 4 sesi: Rp280.000 (hemat 20rb)</p>
+                        </div>
+                        
+                        <div class="package-options">
+                            <label class="package-option">
+                                <input type="radio" name="package" value="1" checked>
+                                <div class="option-content">
+                                    <span class="option-name">1 Sesi</span>
+                                    <span class="option-price">Rp75.000</span>
+                                </div>
+                            </label>
+                            
+                            <label class="package-option recommended">
+                                <input type="radio" name="package" value="4">
+                                <div class="option-content">
+                                    <span class="option-name">4 Sesi (Recommended)</span>
+                                    <span class="option-price">Rp280.000</span>
+                                    <span class="option-save">Hemat Rp20.000</span>
+                                </div>
+                            </label>
+                        </div>
+                        
+                        <div class="available-schedule">
+                            <h3><i class="far fa-clock"></i> Jadwal Tersedia</h3>
+                            <div class="schedule-tags">
+                                <span class="sched-tag available">Senin 09:00</span>
+                                <span class="sched-tag available">Selasa 14:00</span>
+                                <span class="sched-tag available">Rabu 19:00</span>
+                                <span class="sched-tag available">Jumat 16:00</span>
+                                <span class="sched-tag booked">Kamis 10:00</span>
+                            </div>
+                        </div>
+                        
+                        <a href="booking.html" class="btn btn-primary btn-large btn-block">
+                            <i class="fas fa-calendar-check"></i> Booking Sekarang
+                        </a>
+                        
+                        <div class="guarantee">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Jaminan uang kembali jika tidak cocok</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 SOKUL (Sobat Kuliah). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

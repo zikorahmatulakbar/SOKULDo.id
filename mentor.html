@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Mentor - SOKUL</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SOKUL</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="mentor.html" class="active">Mentor</a></li>
+                <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            </ul>
+            
+            <div class="nav-auth">
+                <a href="#" class="btn btn-outline">Daftar</a>
+                <a href="#" class="btn btn-primary">Login</a>
+            </div>
+            
+            <button class="mobile-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mentor List Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Temukan Mentor Terbaikmu</h1>
+            <p>Pilih dari ratusan mentor berpengalaman dari berbagai kampus dan jurusan</p>
+            
+            <!-- Search & Filter -->
+            <div class="search-filter">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Cari nama, jurusan, atau kampus...">
+                </div>
+                
+                <div class="filter-dropdown">
+                    <select>
+                        <option value="">Semua Jurusan</option>
+                        <option value="ti">Teknik Informatika</option>
+                        <option value="manajemen">Manajemen</option>
+                        <option value="hukum">Hukum</option>
+                        <option value="psikologi">Psikologi</option>
+                        <option value="kedokteran">Kedokteran</option>
+                    </select>
+                </div>
+                
+                <div class="filter-dropdown">
+                    <select>
+                        <option value="">Semua Kampus</option>
+                        <option value="ui">Universitas Indonesia</option>
+                        <option value="itb">ITB</option>
+                        <option value="ugm">UGM</option>
+                        <option value="umr">Universitas Muhammadiyah Riau</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentor Grid -->
+    <section class="mentor-list">
+        <div class="container">
+            <div class="mentor-grid">
+                <!-- Mentor Card 1 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Rizky Aditya" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Rizky Aditya</h3>
+                        <p class="mentor-major">Teknik Informatika</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> Universitas Indonesia</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (128)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 7</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">Programming</span>
+                            <span class="tag">Startup</span>
+                            <span class="tag">Algoritma</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp75.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mentor Card 2 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Sarah Amelia" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Sarah Amelia</h3>
+                        <p class="mentor-major">Manajemen</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> Universitas Gadjah Mada</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8 (96)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 5</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">Bisnis</span>
+                            <span class="tag">Marketing</span>
+                            <span class="tag">Keuangan</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp60.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mentor Card 3 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=3" alt="Budi Santoso" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Budi Santoso</h3>
+                        <p class="mentor-major">Hukum</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> Universitas Indonesia</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>5.0 (84)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 8</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">Hukum Bisnis</span>
+                            <span class="tag">Konstitusi</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp80.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mentor Card 4 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=9" alt="Dewi Kusuma" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Dewi Kusuma</h3>
+                        <p class="mentor-major">Psikologi</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> Universitas Padjadjaran</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.7 (72)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 6</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">Konseling</span>
+                            <span class="tag">Tes Psikologi</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp65.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mentor Card 5 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=13" alt="Ahmad Fauzi" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Ahmad Fauzi</h3>
+                        <p class="mentor-major">Teknik Sipil</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> ITB</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (45)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 7</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">AutoCAD</span>
+                            <span class="tag">Struktur</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp70.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mentor Card 6 -->
+                <div class="mentor-card">
+                    <div class="mentor-header">
+                        <img src="https://i.pravatar.cc/150?img=16" alt="Maya Anggraini" class="mentor-photo">
+                        <div class="mentor-badge">
+                            <i class="fas fa-check-circle"></i> Terverifikasi
+                        </div>
+                    </div>
+                    
+                    <div class="mentor-info">
+                        <h3>Maya Anggraini</h3>
+                        <p class="mentor-major">Kedokteran</p>
+                        <p class="mentor-campus"><i class="fas fa-university"></i> Universitas Airlangga</p>
+                        
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>5.0 (156)</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Semester 8</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mentor-tags">
+                            <span class="tag">Anatomi</span>
+                            <span class="tag">Preklinik</span>
+                        </div>
+                        
+                        <div class="mentor-price">
+                            <span class="price">Rp100.000</span>
+                            <span class="per-session">/sesi</span>
+                        </div>
+                        
+                        <a href="detail.html" class="btn btn-primary btn-block">
+                            Lihat Profil
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn btn-outline" disabled><i class="fas fa-chevron-left"></i></button>
+                <button class="btn btn-primary">1</button>
+                <button class="btn btn-outline">2</button>
+                <button class="btn btn-outline">3</button>
+                <button class="btn btn-outline"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 SOKUL (Sobat Kuliah). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
